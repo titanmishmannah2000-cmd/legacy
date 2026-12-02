@@ -34,7 +34,7 @@ const SWATCHES = [
 ];
 
 const SPORTS = [
-  { num: '01', title: 'Soccer', text: 'Kits, socks, shin guards, balls and goalkeeper gloves', img: 'img/scenes/tile-soccer.jpg', alt: 'Soccer player in a blue and yellow kit on a floodlit pitch at night', to: '/collections/soccer-uniforms' },
+  { num: '01', title: 'Soccer', text: 'Kits, socks, shin guards, balls and goalkeeper gloves', img: 'img/scenes/tile-soccer.jpg', alt: 'Soccer player in a red kit striking a ball in a floodlit stadium', to: '/collections/soccer-uniforms' },
   { num: '02', title: 'Basketball', text: 'Sublimated jerseys and shorts', img: 'img/scenes/tile-basketball.jpg', alt: 'Basketball player in a white number 15 uniform spinning a ball under the hoop', to: '/collections/basketball-uniforms' },
   { num: '03', title: 'Football', text: 'Complete American football uniforms', img: 'img/scenes/tile-football.jpg', alt: 'Quarterback in a gold jersey getting ready to throw on a floodlit field', to: '/collections/american-football-uniforms' },
 ];
