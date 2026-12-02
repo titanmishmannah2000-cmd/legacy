@@ -103,7 +103,7 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 1.1, delay: 0.2, ease }}
           >
-            <motion.img style={{ y: imgY }} src="img/scenes/sports-hero.jpg" alt="Basketball player in a white top standing with a ball in a dark studio" />
+            <motion.img style={{ y: imgY }} src="img/scenes/sports-hero.jpg" alt="Basketball player in a red and white kit sitting in the stands with a ball" />
             <span className="hero__streak" aria-hidden="true" />
           </motion.div>
         </div>
