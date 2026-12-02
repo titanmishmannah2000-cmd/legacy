@@ -25,6 +25,10 @@ visitors build a quote list and send one request.
 1. Install Node.js 18 or newer.
 2. In this `sportswear` folder run `npm install`, then `npm run dev` and open the address it prints.
 
+## Netlify
+This site is deployed on Netlify from the `main` branch with **Base directory** `sportswear`
+(settings in `sportswear/netlify.toml`). Every push to `main` that changes files in `sportswear/` redeploys it.
+
 ## Publish it
 Run `npm run build` in this folder. Upload the contents of `sportswear/dist` to any web host
 (Netlify, Vercel, GitHub Pages, cPanel hosting...). It uses hash links (`/#/collections`),

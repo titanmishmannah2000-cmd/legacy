@@ -22,7 +22,8 @@ This repository holds two separate websites, so create **two Netlify sites** fro
 
 The settings are already in `netlify.toml` and `sportswear/netlify.toml`, so for the second site you only need to
 choose "Add new site → Import an existing project", pick this repository again and type `sportswear` as the
-**Base directory**. Each site only rebuilds when its own files change.
+**Base directory**. Each site only rebuilds when its own files change: a push to `main` that touches
+`sportswear/` redeploys the sportswear site, and any other change redeploys the leather site.
 
 ## Publish it
 Run `npm run build`. Upload the contents of the `dist` folder to any web host
