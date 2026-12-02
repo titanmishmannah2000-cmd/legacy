@@ -1,10 +1,10 @@
-# Netlify site 2: Sportswear & teamwear catalogue.
-# In Netlify set "Base directory" to: sportswear
+# Optional second Netlify site (e.g. legacy-sports.netlify.app) with "Base directory" set to: sportswear
+# It builds the same combined website from the repository root, but opens
+# straight into the Sportswear catalogue instead of the split-screen entrance.
+# Visitors can still switch to Leather & Race from the bar under the header.
 [build]
-  command = "npm run build"
+  command = "cd .. && npm ci && VITE_START=sports npx vite build --outDir sportswear/dist --emptyOutDir"
   publish = "dist"
-  # Skip rebuilding when nothing in sportswear/ changed.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
 
 [build.environment]
   NODE_VERSION = "20"
