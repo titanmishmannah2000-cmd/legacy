@@ -1,0 +1,10 @@
+# Netlify site 1: Leather & race gear catalogue (repository root).
+# In Netlify leave "Base directory" empty.
+[build]
+  command = "npm run build"
+  publish = "dist"
+  # Skip rebuilding when only the sportswear site changed.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)sportswear'"
+
+[build.environment]
+  NODE_VERSION = "20"

@@ -12,6 +12,18 @@ visitors build a quote list and send one request.
 1. Install Node.js 18 or newer.
 2. In this folder run `npm install`, then `npm run dev` and open the address it prints.
 
+## Deploy both sites on Netlify (one repository, two sites)
+This repository holds two separate websites, so create **two Netlify sites** from it, both on the `main` branch:
+
+| Netlify site | Base directory | Build command | Publish directory |
+|---|---|---|---|
+| Leather & race gear | *(leave empty)* | `npm run build` | `dist` |
+| Sportswear & teamwear | `sportswear` | `npm run build` | `dist` (i.e. `sportswear/dist`) |
+
+The settings are already in `netlify.toml` and `sportswear/netlify.toml`, so for the second site you only need to
+choose "Add new site → Import an existing project", pick this repository again and type `sportswear` as the
+**Base directory**. Each site only rebuilds when its own files change.
+
 ## Publish it
 Run `npm run build`. Upload the contents of the `dist` folder to any web host
 (Netlify, Vercel, GitHub Pages, cPanel hosting...). It uses hash links (`/#/collections`),
