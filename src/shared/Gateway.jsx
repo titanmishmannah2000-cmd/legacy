@@ -22,8 +22,8 @@ const SIDES = [
     title: 'Teamwear',
     text: 'Sublimated soccer, basketball and American football uniforms, plus socks, shin guards, balls and bags.',
     cta: 'Enter sportswear',
-    img: 'img/products/SU-007.jpg',
-    alt: 'Navy and gold Legacy soccer uniform, front and back',
+    img: 'img/scenes/entrance-teamwear.jpg',
+    alt: 'Soccer team in blue and yellow kit having a team talk on a floodlit pitch at night',
   },
 ];
 

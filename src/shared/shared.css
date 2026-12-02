@@ -32,12 +32,12 @@ body { margin: 0; background: #0b0b0d; }
 .gw--go-leather .gw__half--sports, .gw--go-sports .gw__half--leather { padding: 0; opacity: 0; }
 .gw__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.6; transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.5s; }
 .gw__half--leather .gw__img { object-position: 50% 30%; opacity: 0.78; }
-.gw__half--sports .gw__img { object-fit: contain; padding: 12% 8% 34%; opacity: 1; }
+.gw__half--sports .gw__img { object-position: 42% 50%; opacity: 0.72; }
 .gw__half:hover .gw__img, .gw__half:focus-visible .gw__img { transform: scale(1.05); opacity: 0.8; }
-.gw__half--sports:hover .gw__img { opacity: 1; }
+.gw__half--sports:hover .gw__img { opacity: 0.85; }
 .gw--go-leather .gw__half--leather .gw__img, .gw--go-sports .gw__half--sports .gw__img { transform: scale(1.1); }
 .gw__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 30%, rgba(0, 0, 0, 0.85)); }
-.gw__half--sports .gw__shade { background: linear-gradient(180deg, transparent 45%, rgba(11, 31, 63, 0.97) 80%); }
+.gw__half--sports .gw__shade { background: linear-gradient(180deg, rgba(11, 31, 63, 0.25) 25%, rgba(11, 31, 63, 0.92) 85%); }
 .gw__text { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; max-width: 30rem; }
 .gw__chip { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; background: rgba(255, 255, 255, 0.14); padding: 6px 11px; }
 .gw__title { text-transform: uppercase; line-height: 0.95; font-size: clamp(2.6rem, 6vw, 5.4rem); }
@@ -76,8 +76,6 @@ body { margin: 0; background: #0b0b0d; }
   .gw__half--leather { padding-top: 120px; }
   .gw__title { font-size: clamp(2.2rem, 11vw, 3rem); }
   .gw__lead { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .gw__half--sports { flex-direction: column; align-items: stretch; justify-content: flex-end; }
-  .gw__half--sports .gw__img { position: relative; inset: auto; width: 100%; height: auto; max-height: 19vh; padding: 0; margin: 0 auto 10px; flex: 0 1 auto; min-height: 0; }
   .gw__lead { font-size: 0.92rem; }
   .gw__brand { padding: 10px 16px 9px; }
   .gw__brand img { width: 40px; }
