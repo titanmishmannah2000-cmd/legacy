@@ -34,9 +34,9 @@ const SWATCHES = [
 ];
 
 const SPORTS = [
-  { num: '01', title: 'Soccer', text: 'Kits, socks, shin guards, balls and goalkeeper gloves', img: 'img/products/SU-001.jpg', alt: 'Navy and gold Legacy soccer uniform, front and back', to: '/collections/soccer-uniforms' },
-  { num: '02', title: 'Basketball', text: 'Sublimated jerseys and shorts', img: 'img/products/BB-007.jpg', alt: 'Navy and orange Legacy basketball uniform, front and back', to: '/collections/basketball-uniforms' },
-  { num: '03', title: 'Football', text: 'Complete American football uniforms', img: 'img/products/AFU-001.jpg', alt: 'Navy and gold Legacy American football uniform, front and back', to: '/collections/american-football-uniforms' },
+  { num: '01', title: 'Soccer', text: 'Kits, socks, shin guards, balls and goalkeeper gloves', img: 'img/scenes/tile-soccer.jpg', alt: 'Young soccer player sitting on an indoor pitch holding a ball', to: '/collections/soccer-uniforms' },
+  { num: '02', title: 'Basketball', text: 'Sublimated jerseys and shorts', img: 'img/scenes/tile-basketball.jpg', alt: 'Smiling basketball player in an orange jersey spinning a ball', to: '/collections/basketball-uniforms' },
+  { num: '03', title: 'Football', text: 'Complete American football uniforms', img: 'img/scenes/tile-football.jpg', alt: 'American football player in a white uniform holding a helmet', to: '/collections/american-football-uniforms' },
 ];
 
 const SERVICES = [
@@ -103,7 +103,7 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 1.1, delay: 0.2, ease }}
           >
-            <motion.img style={{ y: imgY }} src="img/products/SU-007.jpg" alt="Navy and gold Legacy soccer uniform, front and back" />
+            <motion.img style={{ y: imgY }} src="img/scenes/sports-hero.jpg" alt="Soccer player standing with a ball under his arm in a studio" />
             <span className="hero__streak" aria-hidden="true" />
           </motion.div>
         </div>
