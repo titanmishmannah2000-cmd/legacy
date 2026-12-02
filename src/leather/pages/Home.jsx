@@ -34,9 +34,9 @@ const SWATCHES = [
 ];
 
 const DISCIPLINES = [
-  { num: '01', title: 'Track', text: 'One-piece race suits and race jackets', img: 'img/scenes/comfort.jpg', alt: 'Rider in a black and red Legacy race suit on track', to: '/collections/race-suits' },
-  { num: '02', title: 'Street', text: 'Biker jackets, vests and fashion leather', img: 'img/scenes/rider.jpg', alt: 'Rider in black leather on a motorcycle', to: '/collections/biker-jackets' },
-  { num: '03', title: 'Gloves', text: 'Race, rider, fashion and textile gloves', img: 'img/scenes/gloves-outdoor.jpg', alt: 'Black Legacy gloves resting on a rock outdoors', to: '/collections/motorcycle-gloves' },
+  { num: '01', title: 'Track', text: 'One-piece race suits and race jackets', img: 'img/scenes/tile-track.jpg', alt: 'Rider in a black and red Legacy one-piece race suit with red knee sliders', to: '/collections/race-suits' },
+  { num: '02', title: 'Street', text: 'Biker jackets, vests and fashion leather', img: 'img/scenes/tile-street.jpg', alt: 'Rider in black Legacy leathers on a naked sports motorbike', to: '/collections/biker-jackets' },
+  { num: '03', title: 'Gloves', text: 'Race, rider, fashion and textile gloves', img: 'img/scenes/tile-gloves.jpg', alt: 'Rider pulling on black Legacy leather race gloves', to: '/collections/motorcycle-gloves' },
 ];
 
 const DETAILS = [
@@ -102,7 +102,7 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 1.1, delay: 0.2, ease }}
           >
-            <motion.img style={{ y: imgY }} src="img/scenes/race-ready.jpg" alt="Rider leaning into a corner in a Legacy race suit" />
+            <motion.img style={{ y: imgY }} src="img/scenes/leather-hero.jpg" alt="Rider in a black and red Legacy race suit beside a sports motorbike" />
             <span className="hero__streak" aria-hidden="true" />
           </motion.div>
         </div>
