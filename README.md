@@ -1,6 +1,10 @@
 # Legacy Elite Sports website (React)
 
 Catalogue website for Legacy Elite Sports LLC in the "Race Red" style.
+
+> This folder is the **leather & race gear** catalogue. The **sportswear & teamwear** catalogue
+> (soccer, basketball, American football uniforms and accessories) lives in [`sportswear/`](sportswear/README.md)
+> as its own separate site.
 Built with Vite, React 18, React Router and Framer Motion. No prices are shown anywhere:
 visitors build a quote list and send one request.
 
