@@ -13,8 +13,8 @@ const SIDES = [
     title: 'Leather & Race',
     text: 'Race suits, race jackets, biker jackets, vests and gloves in genuine leather with CE armour.',
     cta: 'Enter leather & race',
-    img: 'img/scenes/race-ready.jpg',
-    alt: 'Rider leaning into a corner in a Legacy leather race suit',
+    img: 'img/scenes/entrance-leather.jpg',
+    alt: 'Rider in a black leather race suit standing beside a sports motorbike',
   },
   {
     div: 'sports',
